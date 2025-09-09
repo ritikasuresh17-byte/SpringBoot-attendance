@@ -1,0 +1,24 @@
+meta {
+  name: Update Attendance
+  type: http
+  seq: 8
+}
+
+put {
+  url: http://localhost:8080/api/attendance/update/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "student": { "id": 2 },
+    "subject": { "id": 3 },
+    "status": false
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+}
